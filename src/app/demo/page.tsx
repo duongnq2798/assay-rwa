@@ -35,7 +35,7 @@ export default function Demo() {
             the issuers&apos; own announcements. Voice: ElevenLabs (Eric, Eleven v3). Music: Eleven Music.
           </p>
           <p>
-            Sources and image credits:{" "}
+            Also on <a href="https://youtu.be/TPZzQWC1694">YouTube</a>. Sources and image credits:{" "}
             <a href="https://github.com/duongnq2798/assay-rwa/blob/main/docs/video/assets/RESEARCH.md">RESEARCH.md</a> ·{" "}
             <a href="https://github.com/duongnq2798/assay-rwa/blob/main/docs/video/assets/CREDITS.md">CREDITS.md</a>. Try it yourself:{" "}
             <Link href="/">the scanner</Link>, <Link href="/asset/gold">gold</Link>, <Link href="/asset/nvidia">Nvidia</Link>.

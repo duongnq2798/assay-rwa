@@ -5,7 +5,7 @@
 |---|---|
 | Public GitHub repository | ✅ https://github.com/duongnq2798/assay-rwa |
 | Working demo / deployed link | ✅ https://assay-rwa.vercel.app |
-| Demo video | ✅ `docs/video/assay-demo.mp4` (real footage, ElevenLabs voice-over, sourced archive images) · https://assay-rwa.vercel.app/demo |
+| Demo video | ✅ YouTube https://youtu.be/TPZzQWC1694 (embedded on the BUIDL page) · also https://assay-rwa.vercel.app/demo |
 | CMC endpoints named explicitly | ✅ README "CoinMarketCap API usage" + API_INTEGRATION.md |
 | Visible evidence of a real API call (code + response) | ✅ in-app receipts panel, API_INTEGRATION.md, `docs/evidence/` |
 | Note on what the API made possible / where it got in the way | ✅ CMC_API_FEEDBACK.md |
