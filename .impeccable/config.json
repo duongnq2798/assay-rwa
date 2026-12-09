@@ -1,0 +1,26 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "italic-serif-display",
+        "value": "*",
+        "files": [
+          "scripts/brand.html"
+        ],
+        "createdAt": "2026-12-09T09:48:59.241Z",
+        "reason": "Claude decided: the italic 'Different price.' is the documented brand headline (docs/DESIGN.md), and this file is an offline render template for the social card"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "scripts/brand.html"
+        ],
+        "createdAt": "2026-12-09T09:48:59.360Z",
+        "reason": "Claude decided: brand-sheet labels are absolutely positioned 20px/16px inside tiles; the rendered docs/brand/brand-sheet.png shows a clear inset"
+      }
+    ]
+  }
+}
