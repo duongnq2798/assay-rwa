@@ -57,7 +57,7 @@ export default async function Home() {
               <p className="hero-lede">
                 Gold, Nvidia and the S&amp;P 500 now trade on-chain as dozens of tokens from different issuers. ASSAY checks
                 every one against the others and tells you which token actually tracks, which one you can trade size in,
-                and which one is broken.
+                and which one has come loose from the asset it claims to track.
               </p>
             </div>
             {headline ? (
@@ -94,7 +94,7 @@ export default async function Home() {
                 <b className="num">{wrappers.length}</b>
               </div>
               <div className="stat">
-                <span className="eyebrow">Broken or unpriced</span>
+                <span className="eyebrow">Disconnected or unpriced</span>
                 <b className="num premium">{broken}</b>
               </div>
               <div className="stat">
@@ -131,7 +131,7 @@ export default async function Home() {
               </div>
               <p>
                 Every issuer&apos;s tokens across the same 100 assets: how far their liquid tokens sit from consensus, how
-                often they stay within ±25 bps, and how many are broken or unpriced. Catalogue counts come from CMC&apos;s
+                often they stay within ±25 bps, and how many are disconnected or unpriced. Catalogue counts come from CMC&apos;s
                 issuer directory.
               </p>
             </div>

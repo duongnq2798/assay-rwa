@@ -16,7 +16,7 @@ export function IssuerTable({ rows, directory }: { rows: IssuerRow[]; directory:
             <th className="r hide-sm">24h vol</th>
             <th className="r">Median |dev| bps</th>
             <th className="r">Within ±25 bps</th>
-            <th className="r hide-xs">Broken / unpriced</th>
+            <th className="r hide-xs">Disconnected / unpriced</th>
           </tr>
         </thead>
         <tbody>

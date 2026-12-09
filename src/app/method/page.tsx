@@ -74,13 +74,15 @@ export default function Method() {
             are shown next to it as independent references. The derivatives token is never graded as a wrapper.
           </p>
 
-          <h2>3 · Units and broken prices</h2>
+          <h2>3 · Units and disconnected prices</h2>
           <p>
             Some gold tokens are priced per gram (CGO, VNXAU), others per troy ounce. Compared naively they look 97% cheap.
             For any token more than 15% from the seed price, ASSAY tests known denomination factors (31.1035 g/oz, ×10, ×100,
             ×1000 and their inverses) and accepts one if it brings the price within 3%. The token is then compared after
-            normalization and labelled. If no factor explains the gap, the token is marked <b>broken</b> (grade F) and excluded
-            from consensus. Tokens CMC returns without a price are listed as unpriced.
+            normalization and labelled. If no factor explains the gap, the token is marked <b>disconnected</b> (grade F) and excluded
+            from consensus. ASSAY does not claim which side is right: a disconnected token may track a different share class
+            or ratio, or have a stale feed. When two disconnected tokens agree with each other, ASSAY flags a second price
+            cluster. Tokens CMC returns without a price are listed as unpriced.
           </p>
 
           <h2>4 · Grade</h2>
@@ -113,7 +115,7 @@ export default function Method() {
               </tr>
             </tbody>
           </table>
-          <p>A ≥ 80 · B ≥ 65 · C ≥ 50 · D ≥ 35 · F below, or broken.</p>
+          <p>A ≥ 80 · B ≥ 65 · C ≥ 50 · D ≥ 35 · F below, or disconnected.</p>
 
           <h2>5 · Spread, concentration, picker</h2>
           <p>

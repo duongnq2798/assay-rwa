@@ -48,8 +48,9 @@ function findings(a: AssetAssay): Array<{ text: React.ReactNode; tone?: "hot" | 
       tone: "hot",
       text: (
         <>
-          {a.anomalyCount} token{a.anomalyCount > 1 ? "s are" : " is"} priced far from every other wrapper with no denomination that explains it.
-          Treat {a.anomalyCount > 1 ? "them" : "it"} as broken until proven otherwise.
+          {a.anomalyCount} token{a.anomalyCount > 1 ? "s are" : " is"} priced far from the volume-weighted consensus, and no denomination
+          explains the gap. Read the issuer&apos;s terms (share class, token ratio) before trading {a.anomalyCount > 1 ? "them" : "it"}: either the
+          token tracks something else or its price feed is stale.
         </>
       ),
     });

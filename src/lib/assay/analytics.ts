@@ -2,7 +2,7 @@
  * ASSAY analytics: pure functions, no I/O, unit-tested against real CMC responses.
  *
  * The question this answers: "Several issuers sell me a token for the same real-world asset.
- * Which one actually tracks it, which one can I trade size in, and which one is broken?"
+ * Which one actually tracks it, which one can I trade size in, and which one has come loose?"
  */
 import type { RwaQuoteAsset, RwaToken } from "../cmc/types";
 
@@ -234,7 +234,7 @@ export function assayAsset(asset: RwaQuoteAsset): AssetAssay {
       flags.push(
         off === null
           ? "Price cannot be checked: no consensus"
-          : `Price disconnected: ${off > 0 ? "+" : ""}${off.toFixed(0)}% from consensus, no known denomination explains it`,
+          : `Price disconnected: ${off > 0 ? "+" : ""}${off.toFixed(0)}% from consensus, no known denomination explains it. May track a different share class or ratio, or a stale feed`,
       );
       return {
         ...base,
@@ -273,6 +273,15 @@ export function assayAsset(asset: RwaQuoteAsset): AssetAssay {
       flags,
     };
   });
+
+  // Disconnected tokens that agree with each other form a second price cluster: two prices for one asset.
+  const disconnected = wrappers.filter((w) => w.role === "anomaly" && pos(w.price));
+  for (const w of disconnected) {
+    const twins = disconnected.filter((o) => o !== w && Math.abs((o.price as number) / (w.price as number) - 1) <= 0.03);
+    if (twins.length) {
+      w.flags.push(`Agrees with ${twins.map((t) => `${t.symbol} (${t.issuerName})`).join(", ")}: a second price cluster for this asset`);
+    }
+  }
 
   const holdable = wrappers.filter((w) => w.role === "wrapper");
   const liquid = holdable.filter((w) => pos(w.volume24h) && w.volume24h >= LIQUID_VOLUME_USD);
