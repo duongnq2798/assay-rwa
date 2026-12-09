@@ -12,7 +12,7 @@ export function Receipts({ receipts, title = "CMC API receipts for this view" }:
           ▸ {title} · {receipts.length} call{receipts.length === 1 ? "" : "s"}
         </span>
         <span className="muted">
-          {credits} credit{credits === 1 ? "" : "s"} {snapshot ? "· includes snapshot" : ""}
+          {credits} credit{credits === 1 ? "" : "s"} when fetched {snapshot ? "· includes snapshot" : ""}
         </span>
       </summary>
       {receipts.map((r, i) => (

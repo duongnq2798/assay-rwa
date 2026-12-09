@@ -1,0 +1,1 @@
+Same asset. Different price. ASSAY grades every tokenized version of gold, stocks and ETFs using the CoinMarketCap RWA API.
