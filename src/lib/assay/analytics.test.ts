@@ -80,6 +80,14 @@ describe("assayAsset on real CMC data", () => {
     expect(Math.abs(top.deviationBps!)).toBeGreaterThan(0.1);
   });
 
+  it("measures spread as dearest / cheapest liquid wrapper, not as a sum of leave-one-out deviations", () => {
+    const nvda = assayAsset(bySymbol("NVDA"));
+    const px = nvda.wrappers
+      .filter((w) => w.role === "wrapper" && (w.volume24h ?? 0) >= 50_000)
+      .map((w) => w.normalizedPrice!);
+    expect(nvda.dispersionBps!).toBeCloseTo((Math.max(...px) / Math.min(...px) - 1) * 1e4, 6);
+  });
+
   it("computes dispersion and issuer HHI within valid ranges", () => {
     expect(gold.dispersionBps!).toBeGreaterThan(0);
     expect(gold.issuerHhi!).toBeGreaterThan(0);

@@ -298,8 +298,10 @@ export function assayAsset(asset: RwaQuoteAsset): AssetAssay {
 
   const holdable = wrappers.filter((w) => w.role === "wrapper");
   const liquid = holdable.filter((w) => pos(w.volume24h) && w.volume24h >= LIQUID_VOLUME_USD);
-  const devs = liquid.map((w) => w.deviationBps as number);
-  const dispersionBps = devs.length >= 2 ? Math.max(...devs) - Math.min(...devs) : null;
+  // Spread is measured on normalized prices (dearest ÷ cheapest − 1), not on leave-one-out deviations,
+  // which would double-count the gap when only two wrappers are liquid.
+  const prices = liquid.map((w) => w.normalizedPrice as number);
+  const dispersionBps = prices.length >= 2 ? (Math.max(...prices) / Math.min(...prices) - 1) * 1e4 : null;
   const widest = liquid.length
     ? liquid.reduce((a, b) => (Math.abs(b.deviationBps!) > Math.abs(a.deviationBps!) ? b : a))
     : null;
