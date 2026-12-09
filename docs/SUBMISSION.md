@@ -32,19 +32,36 @@
 
 **Links:** app https://assay-rwa.vercel.app · code https://github.com/duongnq2798/assay-rwa · video https://assay-rwa.vercel.app/demo
 
-## X post draft (needs the user's approval before posting)
+## X post draft (X Premium long post; needs the user's approval before posting)
 
-> Same asset. Different price.
->
-> Nvidia trades on-chain as 8 tokens from 7 issuers. Which one tracks the share?
->
-> ASSAY grades every tokenized stock, ETF and gold token with the @CoinMarketCap RWA API.
->
-> Demo: https://assay-rwa.vercel.app/demo
-> BUIDL: https://dorahacks.io/build/53833
-> #BuildwithCMC
+```
+I built ASSAY for #BuildwithCMC: a grading desk for tokenized stocks, ETFs and gold.
 
-About 273 characters, counting each link as 23. The demo page shows the ASSAY social card as its link preview. The film is 3:22, longer than X's 2:20 upload limit for standard accounts, so the post links to it rather than attaching it.
+The problem: Nvidia now trades on-chain as 8 tokens from 7 issuers. Same share, different prices. Which one should you actually hold?
+
+ASSAY answers it with live data from the @CoinMarketCap RWA API:
+
+• Dispersion scanner: the top 100 tokenized assets, every issuer's token on one line
+• A–F grade for every wrapper: tracking, liquidity, size, data quality
+• Wrapper picker: ranks tokens by real entry cost for your ticket size
+• 7-day hourly history: is a premium structural, or just weekend noise?
+• Receipts: every number shows the exact CMC call behind it
+
+What the live data showed on build day:
+• XAUt and PAXG stayed within ±25 bps every hour for a week, while XAUM sat ~50 bps rich
+• One TSLA token was priced at 4× the share
+• Median spread across 60 multi-issuer assets: ~43 bps
+
+CMC's RWA quotes endpoint prices 100 assets and every wrapper in a single call. That one endpoint is what made ASSAY possible.
+
+Demo: https://assay-rwa.vercel.app/demo
+BUIDL: https://dorahacks.io/build/53833
+Code: https://github.com/duongnq2798/assay-rwa
+
+#BuildwithCMC #RWA #Tokenization
+```
+
+Attach docs/video/assay-demo.mp4 natively (3:22, within X Premium's upload limit).
 
 ## Remaining user actions
 1. Approve and publish the X post above from your account, then send the post URL.
