@@ -10,8 +10,8 @@
 | Visible evidence of a real API call (code + response) | ✅ in-app receipts panel, API_INTEGRATION.md, `docs/evidence/` |
 | Note on what the API made possible / where it got in the way | ✅ CMC_API_FEEDBACK.md |
 | One track selected | ✅ Real World Assets |
-| X post with DoraHacks link, demo video, #BuildwithCMC | ⏳ needs the user's account and approval |
-| DoraHacks BUIDL | ✅ created: https://dorahacks.io/build/53833 · ⏳ submit to the hackathon with the X post URL |
+| X post with DoraHacks link, demo video, #BuildwithCMC | ✅ https://x.com/duongngdev/status/2130613898982433111 |
+| DoraHacks BUIDL | ✅ https://dorahacks.io/build/53833 · submitted to the hackathon on 9 Dec 2026, status Under Review, track Real World Assets |
 
 ## DoraHacks form text
 
@@ -64,7 +64,5 @@ Code: https://github.com/duongnq2798/assay-rwa
 Attach docs/video/assay-demo.mp4 natively (3:22, within X Premium's upload limit).
 
 ## Remaining user actions
-1. Approve and publish the X post above from your account, then send the post URL.
-2. In the DoraHacks "Submit Build" form (ASSAY + Real World Assets already selected): paste the X post URL, enter your CMC account email, tick the Terms checkbox, then click Submit for Review (or let Claude click it after you confirm).
-3. Optional: check why the CMC key still shows Basic limits (the registration email must match the CMC account email).
-4. Delete the ElevenLabs keys you lent once you are happy with the video (they only live in the git-ignored .env.local).
+1. Optional: check why the CMC key still shows Basic limits (the registration email must match the CMC account email).
+2. Delete the ElevenLabs keys you lent once you are happy with the video (they only live in the git-ignored .env.local).
