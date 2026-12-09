@@ -130,7 +130,15 @@ export function PremiumChart({ series }: { series: PremiumStats[] }) {
         {ht ? <line x1={x(ht)} x2={x(ht)} y1={M.t} y2={H - M.b} stroke="var(--ink)" strokeDasharray="2 3" /> : null}
       </svg>
       {ht ? (
-        <div className="tooltip" style={{ left: `${(x(ht) / W) * 100}%`, top: "45%" }}>
+        <div
+          className="tooltip"
+          style={{
+            left: `${(x(ht) / W) * 100}%`,
+            top: "45%",
+            // Flip to the left of the cursor in the right part of the chart so it never leaves the frame.
+            transform: x(ht) > W * 0.6 ? "translate(calc(-100% - 12px), -50%)" : undefined,
+          }}
+        >
           <div style={{ marginBottom: 4, opacity: 0.7 }}>{utcStamp(ht)}</div>
           {series.map((s, i) => {
             if (hidden.has(s.cryptoId)) return null;

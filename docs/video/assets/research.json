@@ -1,0 +1,37 @@
+[
+  {
+    "claim": "Backed launched xStocks on 30 June 2025. At launch there were over 60 tokenized US stocks, issued as tokens on Solana and tradable on Bybit, Kraken and Solana DeFi apps such as Kamino, Raydium and Jupiter.",
+    "publisher": "Backed Finance (issuer)",
+    "title": "xStocks are going Live: Tokenized Stocks for the DeFi Era",
+    "url": "https://backed.fi/news-updates/xstocks-are-going-live-tokenized-stocks-for-the-defi-era",
+    "date": "2025-06-30"
+  },
+  {
+    "claim": "Kraken listed 60 xStocks on launch day for eligible non-US clients. The xStocks are SPL tokens on Solana issued by Backed Assets (JE) Limited.",
+    "publisher": "Kraken Blog",
+    "title": "From Wall Street to your wallet: Tokenized equities now available on Kraken",
+    "url": "https://blog.kraken.com/product/xstocks/tokenized-equities-now-available",
+    "date": "2025-06-30"
+  },
+  {
+    "claim": "Robinhood announced stock tokens at an event in Cannes on 30 June 2025. Eligible EU customers get more than 200 US stock and ETF tokens, issued first on Arbitrum. Robinhood plans to move them later to its own Layer 2 chain built on Arbitrum.",
+    "publisher": "Robinhood Newsroom (issuer)",
+    "title": "Robinhood Launches Stock Tokens, Reveals Layer 2 Blockchain, and Expands Crypto Suite in EU and US with Perpetual Futures and Staking",
+    "url": "https://robinhood.com/us/en/newsroom/robinhood-launches-stock-tokens-reveals-layer-2-blockchain-and-expands-crypto-suite-in-eu-and-us-with-perpetual-futures-and-staking",
+    "date": "2025-06-30"
+  },
+  {
+    "claim": "Ondo launched Ondo Global Markets on 3 September 2025 with more than 100 tokenized US stocks and ETFs on Ethereum. Support for BNB Chain and Solana was announced as coming next, and US and UK participants are excluded.",
+    "publisher": "The Block (James Hunt, Daniel Kuhn)",
+    "title": "Ondo debuts over 100 tokenized US stocks and ETFs on Ethereum, with BNB Chain and Solana support to follow",
+    "url": "https://www.theblock.co/post/369284/ondo-tokenized-stocks-etfs-ethereum-bnb-chain-solana",
+    "date": "2025-09-03"
+  },
+  {
+    "claim": "Citing RWA.xyz data, Cointelegraph reported that tokenized stocks had passed $1 billion in total onchain value. Ondo held about 58% of that market and xStocks about 24%.",
+    "publisher": "Cointelegraph (Ezra Reguerra)",
+    "title": "Tokenized stocks surpass $1B as Ondo, xStocks dominate sector",
+    "url": "https://cointelegraph.com/news/tokenized-stocks-surpass-1b-ondo-xstocks-dominate-sector",
+    "date": "2026-03-10"
+  }
+]

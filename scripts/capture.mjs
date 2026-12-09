@@ -44,6 +44,13 @@ await shot("08-receipts", async () => {
   await page.evaluate(() => window.scrollBy(0, 220));
 });
 
+await shot("11-nvidia-assay", async () => {
+  await page.goto(`${base}/asset/nvidia`, { waitUntil: "networkidle" });
+});
+await shot("12-method", async () => {
+  await page.goto(`${base}/method`, { waitUntil: "networkidle" });
+});
+
 const mobile = await browser.newPage({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2 });
 await mobile.goto(`${base}/asset/nvidia`, { waitUntil: "networkidle" });
 await mobile.waitForTimeout(1200);

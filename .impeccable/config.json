@@ -20,6 +20,15 @@
         ],
         "createdAt": "2026-12-09T09:48:59.360Z",
         "reason": "Claude decided: brand-sheet labels are absolutely positioned 20px/16px inside tiles; the rendered docs/brand/brand-sheet.png shows a clear inset"
+      },
+      {
+        "rule": "overused-font",
+        "value": "instrument serif",
+        "files": [
+          "docs/video/raw/cards/*.html"
+        ],
+        "createdAt": "2026-12-09T10:17:24.844Z",
+        "reason": "Claude decided: Instrument Serif is the ASSAY brand display face (docs/DESIGN.md); these are generated, git-ignored video frames"
       }
     ]
   }

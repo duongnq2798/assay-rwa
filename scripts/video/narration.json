@@ -1,0 +1,16 @@
+[
+  { "id": "01-agricola", "text": "In fifteen fifty-six, Georgius Agricola drew assayers at work: weighing, heating, testing metal. Before anyone paid for gold, someone checked what it really was." },
+  { "id": "02-title", "text": "Five centuries later, that question is back. On-chain." },
+  { "id": "03-research", "text": "In twenty twenty-five, tokenized stocks went mainstream. Backed launched xStocks. Robinhood began issuing stock tokens in Europe. Ondo opened Global Markets. Today, CoinMarketCap lists Nvidia as eight tokens from seven issuers." },
+  { "id": "04-problem", "text": "They all claim the same share. But they trade at different prices, with very different liquidity, and some have quietly come loose from the asset. So which one should you actually hold?" },
+  { "id": "05-intro", "text": "This is ASSAY. It puts every wrapper of an asset on one line, and grades it, live from the CoinMarketCap R W A API." },
+  { "id": "06-scanner", "text": "The dispersion scanner covers the top one hundred tokenized assets. Each dot is one issuer's token, placed by its premium to the others. Two batched calls price the whole market: the assets list, then quotes latest for a hundred assets at once. Right now, the median spread is about forty basis points, and nine assets are over a hundred." },
+  { "id": "07-issuers", "text": "The issuer report card ranks every issuer by how closely its tokens track. And every view shows its receipts: the exact endpoint, parameters, credits and CMC timestamp behind each number." },
+  { "id": "08-gold", "text": "Take gold. Assayers once streaked it across a touchstone. ASSAY sets consensus, CMC's average and the derivatives mark side by side. Two gold tokens are priced per gram, so a naive comparison calls them ninety-seven percent cheap. ASSAY detects the unit, and normalizes it." },
+  { "id": "09-picker", "text": "The wrapper picker ranks tokens by total entry cost for your ticket size: premium, plus estimated market impact. At two and a half million dollars, the thin wrappers drop out." },
+  { "id": "10-ledger", "text": "Every wrapper gets a grade from A to F, for tracking, liquidity, size and data quality. Every finding is computed from the numbers on the page." },
+  { "id": "11-history", "text": "Is a gap structural, or just noise? Seven days of hourly history answer that. XAUt and PAXG stayed within twenty-five basis points every single hour. XAUM sat about fifty basis points rich all week." },
+  { "id": "12-tesla", "text": "And when a token comes loose, like one Tesla listing priced at four times the share, ASSAY flags it as disconnected, instead of letting it skew the average." },
+  { "id": "13-build", "text": "Under the hood: five CoinMarketCap endpoints, a server-side key, a clearly labelled snapshot fallback, twenty-five tests, and an open method page." },
+  { "id": "14-close", "text": "ASSAY. Test the token, before you trust the price." }
+]
