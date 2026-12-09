@@ -1,6 +1,6 @@
 1
 00:00:00,500 --> 00:00:04,708
-In fifteen fifty-six, Georgius Agricola drew assayers at work:
+In 1556, Georgius Agricola drew assayers at work:
 
 2
 00:00:04,758 --> 00:00:06,974
@@ -20,7 +20,7 @@ On-chain.
 
 6
 00:00:18,372 --> 00:00:22,914
-In twenty twenty-five, tokenized stocks went mainstream.
+In 2025, tokenized stocks went mainstream.
 
 7
 00:00:22,964 --> 00:00:24,882
@@ -36,7 +36,7 @@ Ondo opened Global Markets.
 
 10
 00:00:31,000 --> 00:00:36,608
-Today, CoinMarketCap lists Nvidia as eight tokens from seven issuers.
+Today, CoinMarketCap lists Nvidia as 8 tokens from 7 issuers.
 
 11
 00:00:37,858 --> 00:00:39,807
@@ -60,7 +60,7 @@ It puts every wrapper of an asset on one line, and grades it, live from the Coin
 
 16
 00:01:04,107 --> 00:01:08,349
-The dispersion scanner covers the top one hundred tokenized assets.
+The dispersion scanner covers the top 100 tokenized assets.
 
 17
 00:01:08,399 --> 00:01:12,705
@@ -72,11 +72,11 @@ Two batched calls price the whole market:
 
 19
 00:01:15,381 --> 00:01:19,495
-the assets list, then quotes latest for a hundred assets at once.
+the assets list, then quotes latest for 100 assets at once.
 
 20
 00:01:19,545 --> 00:01:25,452
-Right now, the median spread is about forty basis points, and nine assets are over a hundred.
+Right now, the median spread is about 40 basis points, and 9 assets are over 100.
 
 21
 00:01:26,702 --> 00:01:32,649
@@ -104,7 +104,7 @@ ASSAY sets consensus, CMC's average and the derivatives mark side by side.
 
 27
 00:01:52,932 --> 00:02:00,371
-Two gold tokens are priced per gram, so a naive comparison calls them ninety-seven percent cheap.
+Two gold tokens are priced per gram, so a naive comparison calls them 97% cheap.
 
 28
 00:02:00,421 --> 00:02:03,613
@@ -120,7 +120,7 @@ premium, plus estimated market impact.
 
 31
 00:02:11,718 --> 00:02:15,497
-At two and a half million dollars, the thin wrappers drop out.
+At $2.5 million, the thin wrappers drop out.
 
 32
 00:02:16,747 --> 00:02:23,579
@@ -140,15 +140,15 @@ Seven days of hourly history answer that.
 
 36
 00:02:35,431 --> 00:02:41,221
-XAUt and PAXG stayed within twenty-five basis points every single hour.
+XAUt and PAXG stayed within 25 basis points every single hour.
 
 37
 00:02:41,271 --> 00:02:45,169
-XAUM sat about fifty basis points rich all week.
+XAUM sat about 50 basis points rich all week.
 
 38
 00:02:46,419 --> 00:02:56,635
-And when a token comes loose, like one Tesla listing priced at four times the share, ASSAY flags it as disconnected, instead of letting it skew the average.
+And when a token comes loose, like one Tesla listing priced at 4× the share, ASSAY flags it as disconnected, instead of letting it skew the average.
 
 39
 00:02:57,885 --> 00:02:59,065
@@ -156,7 +156,7 @@ Under the hood:
 
 40
 00:02:59,115 --> 00:03:09,721
-five CoinMarketCap endpoints, a server-side key, a clearly labelled snapshot fallback, twenty-five tests, and an open method page.
+five CoinMarketCap endpoints, a server-side key, a clearly labelled snapshot fallback, 25 tests, and an open method page.
 
 41
 00:03:10,971 --> 00:03:11,394

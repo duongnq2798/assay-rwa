@@ -14,6 +14,9 @@ export function SiteHeader({ live = true }: { live?: boolean }) {
           <Link href="/method" className="hide-sm">
             Method
           </Link>
+          <Link href="/demo" className="hide-sm">
+            Demo
+          </Link>
           <a href="https://github.com/duongnq2798/assay-rwa" className="hide-sm">
             Code
           </a>

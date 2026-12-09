@@ -5,7 +5,7 @@
 |---|---|
 | Public GitHub repository | ✅ https://github.com/duongnq2798/assay-rwa |
 | Working demo / deployed link | ✅ https://assay-rwa.vercel.app |
-| Demo video | ✅ `docs/video/assay-demo.mp4` (real footage, ElevenLabs voice-over, sourced archive images) · https://github.com/duongnq2798/assay-rwa/blob/main/docs/video/assay-demo.mp4 |
+| Demo video | ✅ `docs/video/assay-demo.mp4` (real footage, ElevenLabs voice-over, sourced archive images) · https://assay-rwa.vercel.app/demo |
 | CMC endpoints named explicitly | ✅ README "CoinMarketCap API usage" + API_INTEGRATION.md |
 | Visible evidence of a real API call (code + response) | ✅ in-app receipts panel, API_INTEGRATION.md, `docs/evidence/` |
 | Note on what the API made possible / where it got in the way | ✅ CMC_API_FEEDBACK.md |
@@ -30,7 +30,7 @@
 >
 > Build-day findings from live data: XAUt and PAXG stayed within ±25 bps in 100% of hours while XAUM averaged +52 bps. Per-gram gold tokens look 97% cheap until normalized. One TSLA wrapper was priced 4× the others. Median spread across 60 multi-issuer assets was 41 bps.
 
-**Links:** app https://assay-rwa.vercel.app · code https://github.com/duongnq2798/assay-rwa · video https://github.com/duongnq2798/assay-rwa/blob/main/docs/video/assay-demo.mp4
+**Links:** app https://assay-rwa.vercel.app · code https://github.com/duongnq2798/assay-rwa · video https://assay-rwa.vercel.app/demo
 
 ## X post draft (needs the user's approval before posting)
 

@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://assay-rwa.vercel.app"><b>Open the live app</b></a> ·
-  <a href="https://github.com/duongnq2798/assay-rwa/blob/main/docs/video/assay-demo.mp4"><b>Watch the 3-min demo</b></a> ·
+  <a href="https://assay-rwa.vercel.app/demo"><b>Watch the 3-min demo</b></a> ·
   <a href="https://dorahacks.io/build/53833">DoraHacks BUIDL</a> ·
   <a href="https://assay-rwa.vercel.app/method">Method</a> ·
   <a href="https://assay-rwa.vercel.app/api/scan">JSON API</a>
@@ -40,9 +40,9 @@
 
 ## Demo video
 
-<a href="https://github.com/duongnq2798/assay-rwa/blob/main/docs/video/assay-demo.mp4"><img src="docs/video/poster.jpg" alt="ASSAY demo video: click to play" width="100%"></a>
+<a href="https://assay-rwa.vercel.app/demo"><img src="docs/video/poster.jpg" alt="ASSAY demo video: click to play" width="100%"></a>
 
-**[▶ Play the demo (3 min, 1080p)](https://github.com/duongnq2798/assay-rwa/blob/main/docs/video/assay-demo.mp4)** · captions: [`assay-demo.srt`](docs/video/assay-demo.srt)
+**[▶ Play the demo (3 min 22 s, 1080p, captions)](https://assay-rwa.vercel.app/demo)** · direct MP4: [assay-rwa.vercel.app/video/assay-demo.mp4](https://assay-rwa.vercel.app/video/assay-demo.mp4) · captions: [`assay-demo.srt`](docs/video/assay-demo.srt)
 
 The video is real footage of the deployed app, recorded frame by frame from the live site with Playwright on 9 Dec 2026, with nothing mocked. It opens with archive material on how assayers tested gold, using public-domain woodcuts from Agricola's *De re metallica* (1556) and freely licensed photos from Wikimedia Commons. The news timeline on screen is sourced to the issuers' own announcements; see [research and credits](docs/video/assets/RESEARCH.md). The voice-over is ElevenLabs (voice "Eric", Eleven v3) and the music is Eleven Music. The whole film is reproducible from [`scripts/video/`](scripts/video).
 

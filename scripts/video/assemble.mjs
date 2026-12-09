@@ -48,7 +48,10 @@ let n = 0;
 const cues = [];
 for (const v of voice) {
   const text = narration.find((x) => x.id === v.id).text.replace(/R W A/g, "RWA");
-  const parts = text.match(/[^.?!:]+[.?!:]?/g).map((s) => s.trim()).filter(Boolean);
+  // Captions use numerals where the voice spells numbers out.
+  const CAPTION_FORMS = [["fifteen fifty-six","1556"],["twenty twenty-five","2025"],["one hundred","100"],["a hundred","100"],["forty basis points","40 basis points"],["nine assets","9 assets"],["twenty-five basis points","25 basis points"],["fifty basis points","50 basis points"],["ninety-seven percent","97%"],["two and a half million dollars","$2.5 million"],["twenty-five tests","25 tests"],["four times","4×"],["eight tokens from seven issuers","8 tokens from 7 issuers"]];
+  const captionText = CAPTION_FORMS.reduce((s, [spoken, written]) => s.split(spoken).join(written), text);
+  const parts = captionText.match(/[^.?!:]+[.?!:]?/g).map((s) => s.trim()).filter(Boolean);
   const len = dur(`${RAW}/vo/${v.id}.mp3`);
   const chars = parts.reduce((a, b) => a + b.length, 0);
   let c = v.at;
