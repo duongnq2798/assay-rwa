@@ -36,16 +36,18 @@
 
 > Same asset. Different price.
 >
-> Nvidia trades on-chain as 7+ tokens from different issuers. Which one actually tracks it?
+> Nvidia trades on-chain as 8 tokens from 7 issuers. Which one tracks the share?
 >
-> ASSAY grades every tokenized stock, ETF and gold token, live from the @CoinMarketCap RWA API (100 assets in a single call).
+> ASSAY grades every tokenized stock, ETF and gold token with the @CoinMarketCap RWA API.
 >
-> https://dorahacks.io/build/53833
+> Demo: https://assay-rwa.vercel.app/demo
+> BUIDL: https://dorahacks.io/build/53833
 > #BuildwithCMC
 
-Attach `docs/video/assay-demo.mp4` to the post (or add the YouTube link).
+About 273 characters, counting each link as 23. The demo page shows the ASSAY social card as its link preview. The film is 3:22, longer than X's 2:20 upload limit for standard accounts, so the post links to it rather than attaching it.
 
 ## Remaining user actions
-1. Upload `docs/video/assay-demo.mp4` to YouTube (unlisted is fine) or attach it to the X post.
-2. Approve the X post and publish it from your account, then paste its URL into the DoraHacks form.
+1. Approve and publish the X post above from your account, then send the post URL.
+2. In the DoraHacks "Submit Build" form (ASSAY + Real World Assets already selected): paste the X post URL, enter your CMC account email, tick the Terms checkbox, then click Submit for Review (or let Claude click it after you confirm).
 3. Optional: check why the CMC key still shows Basic limits (the registration email must match the CMC account email).
+4. Delete the ElevenLabs keys you lent once you are happy with the video (they only live in the git-ignored .env.local).
