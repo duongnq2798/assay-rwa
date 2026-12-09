@@ -25,7 +25,7 @@ function findings(a: AssetAssay): Array<{ text: React.ReactNode; tone?: "hot" | 
     out.push({
       text: (
         <>
-          Cleanest wrapper: <b>{a.best.symbol}</b> ({a.best.issuerName}), {bps(a.best.deviationBps)} bps from consensus with{" "}
+          Cleanest wrapper: <b>{a.best.symbol}</b> ({a.best.issuerName}), {bps(a.best.deviationBps)} bps from the other wrappers with{" "}
           {usd(a.best.volume24h, { compact: true })} traded in 24h.
         </>
       ),
@@ -171,7 +171,7 @@ export default async function AssetPage(props: PageProps<"/asset/[slug]">) {
                 <AssayStrip assay={a} width={720} height={70} range={range} labels fluid />
               </div>
               <p className="muted" style={{ fontSize: 12.5, margin: 0 }}>
-                Each dot is one issuer&apos;s token, sized by market cap. Tick = consensus. Shaded band = ±10 bps.
+                Each dot is one issuer&apos;s token, sized by market cap, placed at its premium to the volume-weighted median of the other wrappers. Shaded band = ±10 bps.
                 <span className="premium"> Vermilion</span> = premium, <span className="discount">cobalt</span> = discount.
               </p>
               <ul style={{ listStyle: "none", padding: 0, margin: "28px 0 0" }}>

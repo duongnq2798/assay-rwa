@@ -18,7 +18,7 @@ export function WrapperTable({ assay }: { assay: AssetAssay }) {
             <th>Grade</th>
             <th>Token · issuer</th>
             <th className="r">Price</th>
-            <th className="r">vs consensus (bps)</th>
+            <th className="r">vs others (bps)</th>
             <th className="r hide-sm">24h volume</th>
             <th className="r hide-sm">Market cap</th>
             <th className="r hide-sm">Share</th>

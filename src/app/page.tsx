@@ -114,7 +114,7 @@ export default async function Home() {
               </div>
               <p>
                 The top 100 tokenized assets by tokenized market cap, each with every issuer&apos;s token placed on one line.
-                The tick is consensus (volume-weighted median). Spread is the gap between the cheapest and dearest token
+                Each dot sits at its premium to the volume-weighted median of the other wrappers for that asset. Spread is the gap between the cheapest and dearest token
                 with more than $50k of daily volume. Click an asset for its full assay.
               </p>
             </div>
@@ -130,7 +130,7 @@ export default async function Home() {
                 <h2 className="display">Who tracks the underlying</h2>
               </div>
               <p>
-                Every issuer&apos;s tokens across the same 100 assets: how far their liquid tokens sit from consensus, how
+                Every issuer&apos;s tokens across the same 100 assets: how far their liquid tokens sit from the other wrappers, how
                 often they stay within ±25 bps, and how many are disconnected or unpriced. Catalogue counts come from CMC&apos;s
                 issuer directory.
               </p>

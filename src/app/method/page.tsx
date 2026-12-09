@@ -70,7 +70,9 @@ export default function Method() {
           <p>
             Consensus is the <b>volume-weighted median</b> of wrapper prices, using only wrappers with at least $50k of 24h
             volume when two or more exist. A median resists one bad print; volume weighting lets the tokens people actually
-            trade set the level. CMC&apos;s own average tokenized price and, where CMC lists one, the asset&apos;s derivatives mark
+            trade set the level. Each wrapper is then measured against the volume-weighted median of the{" "}
+            <b>other</b> wrappers (leave-one-out). Without that, the highest-volume token sets the median and always scores
+            0 bps, which would reward size rather than tracking. CMC&apos;s own average tokenized price and, where CMC lists one, the asset&apos;s derivatives mark
             are shown next to it as independent references. The derivatives token is never graded as a wrapper.
           </p>
 
@@ -121,7 +123,7 @@ export default function Method() {
           <p>
             <b>Spread</b> is max − min deviation among liquid wrappers. <b>Issuer concentration</b> is the
             Herfindahl–Hirschman index of wrapper market cap by issuer (10,000 = a single issuer). The <b>picker</b> ranks
-            wrappers for a ticket size by premium to consensus plus a square-root market-impact estimate, σ<sub>daily</sub> ×
+            wrappers for a ticket size by premium to the other wrappers plus a square-root market-impact estimate, σ<sub>daily</sub> ×
             √(order ÷ 24h volume), with σ from the asset&apos;s 7-day hourly CMC history. It is a ranking aid built on public
             aggregates, not a quote.
           </p>

@@ -73,6 +73,13 @@ describe("assayAsset on real CMC data", () => {
     expect(Math.abs(tsla.consensus! / tsla.cmcAverage! - 1)).toBeLessThan(0.01);
   });
 
+  it("measures each wrapper against the others, so the top-volume token is not 0 bps by construction", () => {
+    const nvda = assayAsset(bySymbol("NVDA"));
+    const top = nvda.wrappers.filter((w) => w.role === "wrapper").sort((a, b) => (b.volume24h ?? 0) - (a.volume24h ?? 0))[0];
+    expect(top.symbol).toBe("NVDAB");
+    expect(Math.abs(top.deviationBps!)).toBeGreaterThan(0.1);
+  });
+
   it("computes dispersion and issuer HHI within valid ranges", () => {
     expect(gold.dispersionBps!).toBeGreaterThan(0);
     expect(gold.issuerHhi!).toBeGreaterThan(0);

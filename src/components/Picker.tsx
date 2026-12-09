@@ -73,7 +73,7 @@ export function Picker({ assay, sigmaDaily }: { assay: AssetAssay; sigmaDaily: n
         </ol>
       )}
       <p id="picker-note" className="muted" style={{ fontSize: 12, margin: "12px 0 0" }}>
-        Estimated entry cost = premium to consensus + square-root impact (σ<sub>daily</sub> {pct(sigma, 2)}
+        Estimated entry cost = premium to the other wrappers + square-root impact (σ<sub>daily</sub> {pct(sigma, 2)}
         {sigmaDaily ? " from CMC 7-day hourly history" : " default; history unavailable"} × √(order ÷ 24h volume)). An estimate from
         public aggregates, not an order-book quote. Grade of top pick:{" "}
         {picks[0] ? <Grade grade={picks[0].wrapper.grade} /> : "—"}

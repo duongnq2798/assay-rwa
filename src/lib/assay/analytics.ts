@@ -47,7 +47,7 @@ export interface WrapperAssay {
   normalizedPrice: number | null;
   unitFactor: number;
   unitNote: string | null;
-  /** (normalizedPrice / consensus − 1) × 10,000. Positive = premium. */
+  /** (normalizedPrice / median of the other wrappers − 1) × 10,000. Positive = premium. */
   deviationBps: number | null;
   marketCap: number | null;
   volume24h: number | null;
@@ -173,10 +173,22 @@ export function assayAsset(asset: RwaQuoteAsset): AssetAssay {
     .filter((t) => resolved.get(t.crypto_id))
     .map((t) => {
       const u = resolved.get(t.crypto_id)!;
-      return { value: (t.price as number) * u.factor, weight: t.volume_24h ?? 0 };
+      return { id: t.crypto_id, value: (t.price as number) * u.factor, weight: t.volume_24h ?? 0 };
     });
-  const liquidInputs = consensusInputs.filter((c) => c.weight >= LIQUID_VOLUME_USD);
-  const consensus = weightedMedian(liquidInputs.length ? liquidInputs : consensusInputs);
+  const liquidOnly = (xs: typeof consensusInputs) => {
+    const liquid = xs.filter((c) => c.weight >= LIQUID_VOLUME_USD);
+    return liquid.length ? liquid : xs;
+  };
+  const consensus = weightedMedian(liquidOnly(consensusInputs));
+
+  /**
+   * Each wrapper is measured against the volume-weighted median of the OTHER wrappers
+   * (leave-one-out). Otherwise the highest-volume token sets the median and always scores 0 bps.
+   */
+  const referenceFor = (id: number): number | null => {
+    const others = consensusInputs.filter((c) => c.id !== id);
+    return weightedMedian(liquidOnly(others)) ?? consensus;
+  };
 
   const wrapperMcap = tokens
     .filter((t) => !isDerivative(t))
@@ -251,15 +263,16 @@ export function assayAsset(asset: RwaQuoteAsset): AssetAssay {
     }
 
     const normalizedPrice = (t.price as number) * unit.factor;
-    const deviationBps = (normalizedPrice / consensus - 1) * 1e4;
+    const reference = referenceFor(t.crypto_id) ?? consensus;
+    const deviationBps = (normalizedPrice / reference - 1) * 1e4;
     const parts = scoreWrapper({ deviationBps, volume24h: base.volume24h, marketCap: base.marketCap, price: base.price });
     const score = parts.tracking + parts.liquidity + parts.size + parts.data;
     if (unit.note) flags.push(unit.note);
     if (!pos(base.volume24h)) flags.push("No reported 24h volume");
     else if (base.volume24h < LIQUID_VOLUME_USD) flags.push("Thin: under $50k traded in 24h");
     if (!pos(base.marketCap)) flags.push("No reported market cap");
-    if (deviationBps >= 50) flags.push(`Premium: ${deviationBps.toFixed(0)} bps above consensus`);
-    if (deviationBps <= -50) flags.push(`Discount: ${Math.abs(deviationBps).toFixed(0)} bps below consensus`);
+    if (deviationBps >= 50) flags.push(`Premium: ${deviationBps.toFixed(0)} bps above the other wrappers`);
+    if (deviationBps <= -50) flags.push(`Discount: ${Math.abs(deviationBps).toFixed(0)} bps below the other wrappers`);
     return {
       ...base,
       role: "wrapper" as const,

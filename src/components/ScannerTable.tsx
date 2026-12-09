@@ -97,7 +97,7 @@ export function ScannerTable({ assays }: { assays: AssetAssay[] }) {
                   {a.anomalyCount ? (
                     <>
                       {" "}
-                      <span className="tag hot" title="Wrappers whose price is disconnected from consensus">
+                      <span className="tag hot" title="Wrappers whose price is disconnected from the other wrappers">
                         {a.anomalyCount} disconnected
                       </span>
                     </>

@@ -39,7 +39,7 @@ export function AssayStrip({
       style={fluid ? { display: "block", height: "auto" } : undefined}
       viewBox={`0 0 ${width} ${height + (labels ? 18 : 0)}`}
       role="img"
-      aria-label={`${assay.symbol}: ${dots.length} wrappers placed by deviation from consensus, range ±${range} bps`}
+      aria-label={`${assay.symbol}: ${dots.length} wrappers placed by premium to the other wrappers, range ±${range} bps`}
     >
       <rect className="band" x={x(-10)} y={mid - 7} width={band} height={14} />
       <line className="axis" x1={pad} x2={width - pad} y1={mid} y2={mid} />
