@@ -40,7 +40,7 @@ Doing this today means opening a dozen token pages, converting grams to troy oun
 
 - **Gold:** XAUt and PAXG stayed within ±25 bps of the CMC average in **100% of the last 167 hours**. Matrixdock's XAUM averaged **+52 bps** and was within the band only 16% of the time. Comtech's per-gram CGO also ran a premium (+54 bps mean) once normalized. Wrapper choice is a real cost even for the most mature RWA.
 - **Spot gold wrappers traded ~55 bps below CMC's gold derivatives mark.**
-- **61 assets** had 2+ liquid wrappers. Median spread between their cheapest and dearest wrapper: **49 bps**. Ten were over 100 bps. IBM led at 340–384 bps (IBMon at a premium).
+- **60 assets** had 2+ liquid wrappers. Median spread between the cheapest and dearest liquid wrapper: **41 bps**. Ten were over 100 bps. IBM led at ~334 bps (IBMon at a premium), then QCOM at ~270 bps (QCOMon).
 - **Disconnected tokens:** Hyperliquid's TSLA (4.05×) and QQQ (1.7×), two SNDK wrappers agreeing at ~8× the others, two SpaceX wrappers at ~4×, NFLXon at 2.3×. ASSAY flags these instead of averaging them in.
 
 These are observations from public aggregates on one day, not trading advice.

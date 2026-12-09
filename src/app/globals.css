@@ -1133,3 +1133,16 @@ a.row-link:hover b {
     text-align: left;
   }
 }
+
+/* long flag text inside the picker wraps instead of widening the page */
+.pick-list .tag {
+  white-space: normal;
+}
+
+.prose code {
+  overflow-wrap: anywhere;
+}
+
+.prose table {
+  table-layout: fixed;
+}
