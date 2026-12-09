@@ -22,13 +22,23 @@ export function ScannerTable({ assays }: { assays: AssetAssay[] }) {
   const [sort, setSort] = useState<SortKey>("dispersion");
   const [type, setType] = useState<TypeFilter>("all");
   const [multiOnly, setMultiOnly] = useState(true);
+  const [query, setQuery] = useState("");
 
   const rows = useMemo(() => {
     return assays
       .filter((a) => (type === "all" ? true : a.assetType === type))
-      .filter((a) => (multiOnly ? a.liquidWrapperCount >= 2 : true))
+      .filter((a) => (multiOnly && !query ? a.liquidWrapperCount >= 2 : true))
+      .filter((a) => {
+        const q = query.trim().toLowerCase();
+        if (!q) return true;
+        return (
+          a.symbol.toLowerCase().includes(q) ||
+          a.name.toLowerCase().includes(q) ||
+          a.wrappers.some((w) => w.symbol.toLowerCase().includes(q) || w.issuerName.toLowerCase().includes(q))
+        );
+      })
       .sort((a, b) => SORTS[sort](b) - SORTS[sort](a));
-  }, [assays, sort, type, multiOnly]);
+  }, [assays, sort, type, multiOnly, query]);
 
   const th = (key: SortKey, label: string, cls = "") => (
     <th className={cls} aria-sort={sort === key ? "descending" : "none"}>
@@ -48,6 +58,14 @@ export function ScannerTable({ assays }: { assays: AssetAssay[] }) {
             </button>
           ))}
         </div>
+        <input
+          type="search"
+          className="search"
+          placeholder="Search asset, token or issuer"
+          aria-label="Search asset, token or issuer"
+          value={query}
+          onChange={(e) => setQuery(e.target.value)}
+        />
         <label className="check">
           <input type="checkbox" checked={multiOnly} onChange={(e) => setMultiOnly(e.target.checked)} />
           Only assets with 2+ liquid wrappers (comparable)

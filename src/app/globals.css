@@ -1146,3 +1146,29 @@ a.row-link:hover b {
 .prose table {
   table-layout: fixed;
 }
+
+.search {
+  all: unset;
+  box-sizing: border-box;
+  border: 1px solid var(--ink);
+  padding: 6px 10px;
+  font-size: 13px;
+  min-width: 240px;
+  background: var(--paper);
+}
+
+.search::placeholder {
+  color: var(--ink-3);
+}
+
+.search:focus-visible {
+  outline: 2px solid var(--premium);
+  outline-offset: 1px;
+}
+
+@media (max-width: 480px) {
+  .search {
+    min-width: 0;
+    width: 100%;
+  }
+}
