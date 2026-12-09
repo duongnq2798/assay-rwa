@@ -29,6 +29,24 @@
         ],
         "createdAt": "2026-12-09T10:17:24.844Z",
         "reason": "Claude decided: Instrument Serif is the ASSAY brand display face (docs/DESIGN.md); these are generated, git-ignored video frames"
+      },
+      {
+        "rule": "overused-font",
+        "value": "instrument sans",
+        "files": [
+          "docs/video/raw/cards/*.html"
+        ],
+        "createdAt": "2026-12-09T10:36:43.995Z",
+        "reason": "Claude decided: ASSAY brand system (paper #F2EEE4, Instrument Sans/Serif) documented in docs/DESIGN.md; these are generated, git-ignored video frames"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "docs/video/raw/cards/*.html"
+        ],
+        "createdAt": "2026-12-09T10:36:44.217Z",
+        "reason": "Claude decided: ASSAY brand system (paper #F2EEE4, Instrument Sans/Serif) documented in docs/DESIGN.md; these are generated, git-ignored video frames"
       }
     ]
   }
